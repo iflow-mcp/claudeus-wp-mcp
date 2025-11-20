@@ -1,0 +1,7 @@
+{
+  "default": {
+    "URL": "https://example.com",
+    "USER": "test",
+    "PASS": "test123"
+  }
+}

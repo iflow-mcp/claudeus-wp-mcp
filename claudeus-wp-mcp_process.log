@@ -1,0 +1,2 @@
+[2025-11-20 12:06:45] [SUCCESS] 构建项目生成可执行包: TypeScript编译成功，生成dist目录，包含index.js和inspector-wrapper.js文件
+[2025-11-20 12:06:45] [INFO] 本地测试验证工具功能: 开始执行本地测试
